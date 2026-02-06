@@ -1,4 +1,4 @@
-France Flag Project for React Native Expo
+# France Flag Project for React Native Expo
 This project is a straightforward implementation of the French national flag designed to explore the fundamentals of layout design in React Native. It was built using the Expo framework to demonstrate how Flexbox properties can be used to structure a user interface across different mobile devices.
 
 The application works by setting a main container with a horizontal flex direction, allowing three separate view components to sit side by side. Each component is assigned an equal flex value and a specific background color representing the blue, white, and red stripes of the flag. This ensures the layout remains responsive and fills the screen regardless of the device dimensions.
